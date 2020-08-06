@@ -76,9 +76,6 @@ _2020-03-10 18:06 references and links_
 https://docs.google.com/document/d/1uqYFBNVh1QS-LK-LyMenrJ0eVDk5TT1KMObo4zn0bKE/edit# <= Federation Manager 2020 ICP Planning +
 
 - - -
-_2020-02-24 11:18 SCIM / Swagger_
-
-- - -
 _2019-05-28 16:49 connector for fedmgr api: https://fmdev.inc.testbed.tier.internet2.edu/siteadmin/api_
 
 returnable resources
@@ -111,6 +108,8 @@ Federation Manager <=> midPoint: 1st as SoR0:00, eventually as provisioning targ
 * midPoint’s core reference: Guide to Connector Development
 * Step 1: Understand which operations we want to do against the API, mapping to the connector functions; Understand which objects we expect to get from FM: Accounts, Organizations, Entitlements (roles)
 * Federation Manager API is read only for now
+
+.
 
 - - -
 _2019-05-17 07:09 success with fedmgr api_
