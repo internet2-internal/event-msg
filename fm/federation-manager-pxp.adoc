@@ -4,7 +4,7 @@ https://fmdev.inc.testbed.tier.internet2.edu/siteadmin/api +
 Editor: Nick Roy
 
 - - -
-_2020-08-05 20:23 JIRA FMIC-25: Fed Mgr messaging_
+_2020-08-05 20:23 JIRA link:https://todos.internet2.edu/browse/FMIC-25[FMIC-25]: Fed Mgr messaging_
 
 Create and test FM message consumer(s) to read FM messages in ICP dev environment, reconcile group changes into the proper groups via Grouper API calls. Reconcile user changes into COmanage via COmanage API calls.
 
