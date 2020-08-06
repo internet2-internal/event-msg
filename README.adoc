@@ -5,14 +5,14 @@
 :Revision:  01
 :SelfLink:  https://github.internet2.edu/api-schema/event-msg
 :Editor:    Keith Hazelton
-:Email:     hazelton@internet2.edu
+:Email:     hazelton@internet2.edu 
 :Copyright: (C) 2020 Internet2, InCommon Trusted Access Platform
 
 [INFO]
 ====
 Revision: {Revision} ({Date}) +
 Self-link: {SelfLink} +
-Editor: {Editor}, {Email}
+Editor: {Editor}, {Email} +
 {Copyright}
 
 ====
