@@ -1,6 +1,7 @@
 === Federation Manager P*P
 https://github.internet2.edu/InCommon/siteadmin/blob/master/api/swagger.json +
-https://fmdev.inc.testbed.tier.internet2.edu/siteadmin/api
+https://fmdev.inc.testbed.tier.internet2.edu/siteadmin/api +
+Editor: Nick Roy
 
 - - -
 _2020-08-05 20:23 JIRA FMIC-25: Fed Mgr messaging_
