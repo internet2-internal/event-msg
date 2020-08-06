@@ -1,4 +1,18 @@
-# event-msg
-Event-Driven Architecture
+= event-msg:  Event-Driven Architecture
 
+== (c) 2020 Internet2, InCommon Trusted Access Platform
+:Email:     hazelton@internet2.edu
+:Date:      2020-07-29
+:Revision:  01
+:SelfLink:  https://github.internet2.edu/api-schema/idMatchApi
+:Editor:    Keith Hazelton
+:Email:     hazelton@internet2.edu
+
+[INFO]
+====
+Revision: {Revision} +
+{Date} +
+Self-link: {SelfLink} +
+Editor: {Editor}, {Email}
+====
 === Resources and Links
