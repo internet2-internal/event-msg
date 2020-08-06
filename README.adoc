@@ -17,3 +17,6 @@ Editor: {Editor}, {Email}
 ====
 === Resources and Links
 * https://www.asyncapi.com/ <= Async API
+* Federation Manager
+** https://todos.internet2.edu/browse/FMIC-25 <= JIRA Issues: FMIC-25 FM Message Consumer Creation
+** 
