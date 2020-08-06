@@ -3,7 +3,7 @@ https://github.internet2.edu/InCommon/siteadmin/blob/master/api/swagger.json +
 https://fmdev.inc.testbed.tier.internet2.edu/siteadmin/api
 
 - - -
-_2020-08-05 20:23 Fed Mgr messaging FMIC-25_
+_2020-08-05 20:23 JIRA FMIC-25: Fed Mgr messaging_
 
 Create and test FM message consumer(s) to read FM messages in ICP dev environment, reconcile group changes into the proper groups via Grouper API calls. Reconcile user changes into COmanage via COmanage API calls.
 
