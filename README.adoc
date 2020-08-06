@@ -16,3 +16,4 @@ Self-link: {SelfLink} +
 Editor: {Editor}, {Email}
 ====
 === Resources and Links
+* https://www.asyncapi.com/ <= Async API
