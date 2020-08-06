@@ -16,7 +16,7 @@ Self-link: {SelfLink} +
 Editor: {Editor}, {Email}
 ====
 === Resources and Links
-* https://www.asyncapi.com/ <= Async API
+* https://www.asyncapi.com/ <= Async API Home
 * Federation Manager
 ** https://todos.internet2.edu/browse/FMIC-25 <= JIRA Issues: FMIC-25 FM Message Consumer Creation
 ** link:fm/federation-manager-pxp.adoc[] <= Federation Manager P*P
