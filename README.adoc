@@ -1,6 +1,6 @@
 = event-msg:  Event-Driven Architecture
 
-== (c) 2020 Internet2, InCommon Trusted Access Platform
+== (C) 2020 Internet2, InCommon Trusted Access Platform
 :Email:     hazelton@internet2.edu
 :Date:      2020-07-29
 :Revision:  01
