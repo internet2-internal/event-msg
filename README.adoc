@@ -2,9 +2,9 @@
 
 == (C) 2020 Internet2, InCommon Trusted Access Platform
 :Email:     hazelton@internet2.edu
-:Date:      2020-07-29
+:Date:      2020-08-06
 :Revision:  01
-:SelfLink:  https://github.internet2.edu/api-schema/idMatchApi
+:SelfLink:  https://github.internet2.edu/api-schema/event-msg
 :Editor:    Keith Hazelton
 :Email:     hazelton@internet2.edu
 
