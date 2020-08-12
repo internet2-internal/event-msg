@@ -8,7 +8,7 @@ _2020-08-05 20:23 JIRA link:https://todos.internet2.edu/browse/FMIC-25[FMIC-25]:
 
 Create and test FM message consumer(s) to read FM messages in ICP dev environment, reconcile group changes into the proper groups via Grouper API calls. Reconcile user changes into COmanage via COmanage API calls.
 
-Reference: Message schema https://docs.google.com/document/d/1jS2eyBXV49hs29WSAJxpPeWn6Xz2HE5vzhZI4q8EbDg/edit?usp=sharing
+Reference: Message schema https://github.internet2.edu/internet2/event-msg/blob/master/fm/federation-manager-message-formats.adoc
 
 Consume messages consisting of outer resourceTypes:
 
@@ -61,7 +61,7 @@ _2020-08-03 11:18 FM messaging requirements_
 
 Reminder @channel, Nick completed final implementer’s draft of the FM message types, thanks everyone for your feedback
 prior to the ICP meeting this Thursday:
-https://docs.google.com/document/d/1jS2eyBXV49hs29WSAJxpPeWn6Xz2HE5vzhZI4q8EbDg/edit?usp=sharing
+https://github.internet2.edu/internet2/event-msg/blob/master/fm/federation-manager-message-formats.adoc
 
 Additionally, here are the detailed FM message consumer requirements: https://todos.internet2.edu/browse/FMIC-25
 Please comment on these requirements in JIRA.
@@ -74,7 +74,7 @@ Please comment on these requirements in JIRA.
 - - -
 _2020-03-10 18:06 references and links_
 
-https://docs.google.com/document/d/1uqYFBNVh1QS-LK-LyMenrJ0eVDk5TT1KMObo4zn0bKE/edit# <= Federation Manager 2020 ICP Planning +
+https://github.internet2.edu/internet2/event-msg/blob/master/fm/federation-manager-message-formats.adoc <= Federation Manager 2020 ICP Planning +
 
 - - -
 _2019-05-28 16:49 connector for fedmgr api: https://fmdev.inc.testbed.tier.internet2.edu/siteadmin/api_
