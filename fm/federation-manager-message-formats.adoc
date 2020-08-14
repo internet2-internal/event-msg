@@ -94,5 +94,4 @@ orgURL: ? {FM organization URL}
 
 == Object type: FederationMetadata
 
-(CURRENTLY OUT OF SCOPE)
-**  
+** (CURRENTLY OUT OF SCOPE) **
