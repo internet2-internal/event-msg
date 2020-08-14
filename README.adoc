@@ -1,8 +1,8 @@
 = event-msg:  Event-Driven Architecture
 
 :Email:     hazelton@internet2.edu
-:Date:      2020-08-06
-:Revision:  01
+:Date:      2020-08-14
+:Revision:  02
 :SelfLink:  https://github.internet2.edu/api-schema/event-msg
 :Editor:    Keith Hazelton
 :Email:     hazelton@internet2.edu 
