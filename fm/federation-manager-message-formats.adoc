@@ -26,7 +26,7 @@
 
 === Attributes:
 
-resourceTypeVersion: { string literal: “1.0.0” }
+resourceTypeVersion: { string literal: “1.1.0” }
 
 resourceType: { string literal: “FMperson” }
 
@@ -52,7 +52,7 @@ fmIsIdentityProofed: ? {if LOA < 1, should be “false”; if LOA > 1, should be
 
 === Attributes:
 
-resourceTypeVersion: { string literal: “1.0.0” }
+resourceTypeVersion: { string literal: “1.1.0” }
 
 resourceType: { string literal: “FMrole” }
 
@@ -74,7 +74,7 @@ FMperson: ? {If message action is personadd or personremove, this value MUST NOT
 
 === Attributes:
 
-resourceTypeVersion: { string literal: “1.0.0” }
+resourceTypeVersion: { string literal: “1.1.0” }
 
 resourceType: { string literal: “FMorg” }
 
