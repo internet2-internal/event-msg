@@ -3,7 +3,7 @@
 :Email:     hazelton@internet2.edu
 :Date:      2020-08-14
 :Revision:  02
-:SelfLink:  https://github.internet2.edu/api-schema/event-msg
+:SelfLink:  https://github.internet2.edu/internet2/event-msg
 :Editor:    Keith Hazelton
 :Email:     hazelton@internet2.edu 
 :Copyright: (C) 2020 Internet2, InCommon Trusted Access Platform
