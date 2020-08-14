@@ -1,4 +1,4 @@
-**Title**: FM Message Schema
+**Title**: InCommon Federation Manager Message Schema
 
 **Status**: Implementer’s Draft (I-D)
 
