@@ -19,6 +19,7 @@ Editor: {Editor}, {Email} +
 === Resources and Links
 * https://www.asyncapi.com/ <= Async API Home
 * Federation Manager
-** https://todos.internet2.edu/browse/FMIC-25 <= JIRA Issues: FMIC-25 FM Message Consumer Creation
-** link:fm/federation-manager-pxp.adoc[] <= Federation Manager P*P
-** link:https://github.internet2.edu/internet2/event-msg/blob/master/fm/federation-manager-message-formats.adoc] <= FM Message Schema
+** https://todos.internet2.edu/browse/FMIC-25[JIRA Issues: FMIC-25 FM Message Consumer Creation]
+** link:fm/federation-manager-pxp.adoc[Federation Manager P*P]
+** link:https://github.internet2.edu/internet2/event-msg/blob/master/fm/federation-manager-message-formats.adoc[FM Message Schema]
+** link:https://www.asyncapi.com/docs/specifications/2.0.0/#definitionsProtocol[Federation Manager Event Messaging, Async API Specification (A2S) 2.0.0]
