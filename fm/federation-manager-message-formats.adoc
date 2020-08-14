@@ -4,7 +4,7 @@
 
 **Version**: 1.1
 
-**Date**: 2020-07-29
+**Date**: 2020-08-11
 
 **Prepared by**: Nic Roy, Internet2 Trust and Identity Services
 
