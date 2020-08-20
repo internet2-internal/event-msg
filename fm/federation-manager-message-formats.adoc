@@ -36,7 +36,12 @@ schemas: { collection of schema references for the message format(s) } <1>
 
 eventType: {create, read, update, delete}
 ----
-<1> In JSON: schemas: Array of strings
+<1> In YAML: 
+---
+schemas: 
+  - s1: http://../.
+  - s2: ...
+---
 
 [source,js
 ----
