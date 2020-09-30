@@ -1,6 +1,6 @@
 === Federation Manager P*P
-https://github.internet2.edu/InCommon/siteadmin/blob/master/api/swagger.json +
-https://fmdev.inc.testbed.tier.internet2.edu/siteadmin/api +
+https://github.internet2.edu/InCommon/siteadmin/blob/master/api/swagger.json (404) +
+https://fmdev.inc.testbed.tier.internet2.edu/siteadmin/api (404) +
 Editor: Nick Roy
 
 - - -
