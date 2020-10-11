@@ -1,26 +1,3 @@
 = event-msg:  Event-Driven Architecture
 
-:Email:     hazelton@internet2.edu
-:Date:      2020-08-14
-:Revision:  02
-:SelfLink:  https://github.internet2.edu/internet2/event-msg
-:Editor:    Keith Hazelton
-:Email:     hazelton@internet2.edu 
-:Copyright: (C) 2020 Internet2, InCommon Trusted Access Platform
-
-[INFO]
-====
-Revision: {Revision} ({Date}) +
-Self-link: {SelfLink} +
-Editor: {Editor}, {Email} +
-{Copyright}
-
-====
-=== Resources and Links
-* https://www.asyncapi.com/ <= Async API Home
-* link:https://www.asyncapi.com/docs/specifications/2.0.0/[Async API Specification (A2S) 2.0.0]
-* Federation Manager
-** https://todos.internet2.edu/browse/FMIC-25[JIRA Issues: FMIC-25 FM Message Consumer Creation]
-** link:fm/federation-manager-pxp.adoc[Federation Manager P*P]
-** link:https://github.internet2.edu/internet2/event-msg/blob/master/fm/federation-manager-message-formats.adoc[FM Message Schema]
-
+DEPRECATED. See https://github.internet2.edu/internet2/fed-mgr-msg
