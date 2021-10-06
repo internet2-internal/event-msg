@@ -30,6 +30,6 @@ In the current state of the art, settable configurations of messaging infrastruc
 
 auto scaling, auto recovery from service failures all the usual robustness measures
 
-*Can these be combined to mitigate failure modes of event-driven, async, concurrent architectures?* 
+=== Can these be combined to mitigate failure modes of event-driven, async, concurrent architectures? 
 
 
