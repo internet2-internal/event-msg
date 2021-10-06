@@ -7,6 +7,8 @@ Name: Keith Hazelton, TAP
 or +
 Async-for-IAM advocates respond to charges of heedless frivolity*
 
+- - -
+
 *Many challenges have been raised to the viability of asynchronous and concurrent messaging architectures as a basis for identity and access management processes*
 
 - At any step in the prescribed flow from causes to effects in IAM processing, errors may occur 
