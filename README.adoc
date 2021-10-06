@@ -25,8 +25,8 @@ In the current state of the art, settable configurations of messaging infrastruc
 ` 'Read-only, time-stamped, persistent, immutable, event logs' +
 ` 'Event sourcing' +
 ` 'Preserved order of messages' +
-` 'Saga pattern via orchestration or choreography'
-` 'API gateway'
+` 'Saga pattern via orchestration or choreography' +
+` 'API gateway' +
 ` 'Back pressure' +
 ` 'Auto scaling, auto recovery from service failures' all the usual robustness measures +
 ... +
