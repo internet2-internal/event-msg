@@ -1,3 +1,2 @@
-= event-msg:  Event-Driven Architecture
+= event-msg:  Event-Driven Architectures
 
-DEPRECATED. See https://github.internet2.edu/internet2/fed-mgr-msg
