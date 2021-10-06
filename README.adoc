@@ -25,7 +25,7 @@ In the current state of the art, settable configurations of messaging infrastruc
 ` 'Read-only, time-stamped, persistent, immutable, event logs' +
 ` 'Event sourcing' +
 ` 'Back pressure' +
-` 'auto scaling, auto recovery from service failures' all the usual robustness measures +
+` 'Auto scaling, auto recovery from service failures' all the usual robustness measures +
 ... +
 ...
 
