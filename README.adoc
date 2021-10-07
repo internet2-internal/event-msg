@@ -2,11 +2,7 @@
 
 === ACAMP 2021, Burren fireside, 11:50 am Eastern
 *Can event-driven messaging be made compatible with IAM infrastructure?* +
-Name: Keith Hazelton, TAP 
-
-*Mutual speculation about a stream-processing take on IAM* +
-or +
-*Async-for-IAM advocates respond to charges of heedless frivolity*
+Proposer: Keith Hazelton, TAP 
 
 - - -
 
