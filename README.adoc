@@ -1,7 +1,8 @@
 = Event-Driven Architectures
 
-=== ACAMP 2021 Session Proposal: Exotica: A Stream-processing Take on IAM
-Name: Keith Hazelton, TAP
+=== ACAMP 2021, Burren fireside, 11:50 am Eastern
+*Can event-driven messaging be made compatible with IAM infrastructure?* +
+Name: Keith Hazelton, TAP 
 
 *Mutual speculation about a stream-processing take on IAM* +
 or +
