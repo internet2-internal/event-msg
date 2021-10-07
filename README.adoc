@@ -22,6 +22,7 @@ In the current state of the art, settable configurations of messaging infrastruc
 
 ` 'Exactly once' guarantees on delivery +
 ` 'Idempotent functions' +
+` 'Commutative replicated data types' (CRDT)
 ` 'Read-only, time-stamped, persistent, immutable, event logs' +
 ` 'Event sourcing' +
 ` 'Preserved order of messages' +
