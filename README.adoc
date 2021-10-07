@@ -22,7 +22,7 @@ In the current state of the art, settable configurations of messaging infrastruc
 
 ` 'Exactly once' guarantees on delivery +
 ` 'Idempotent functions' +
-` 'conflict-free replicated data types' (CRDT) +
+` 'Conflict-free replicated data types' (CRDT) +
 ` 'Commutative replicated data types' (CmRDT) +
 ` 'Convergent replicated data types' (CvRDT) +
 ` 'Read-only, time-stamped, persistent, immutable, event logs' +
